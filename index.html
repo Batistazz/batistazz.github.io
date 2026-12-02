@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="darkreader-lock">
+<title>Estudos · Batistaz</title>
+<meta name="description" content="Link central dos materiais de estudo: TOCE Lab, HMEC Lab e Pediatria Lab. Material de apoio, não é referência bibliográfica.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+  :root{ --ink:#111; --muted:#6B6B70; --line:#E4E4E7; --soft:#F6F6F7; --accent:#B91C1C; --bg:#fff }
+  *{ box-sizing:border-box; margin:0; padding:0 }
+  html{ -webkit-text-size-adjust:100% }
+  body{ font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:var(--bg); line-height:1.5 }
+  a{ color:inherit }
+  .wrap{ max-width:960px; margin:0 auto; padding:0 20px }
+  header.topo{ border-bottom:1px solid var(--line) }
+  header.topo .wrap{ display:flex; align-items:center; gap:8px; padding-top:16px; padding-bottom:16px; font-size:13px; letter-spacing:.12em; text-transform:uppercase; font-weight:700; color:var(--accent) }
+  header.topo svg{ width:12px; height:16px }
+  header.topo span{ color:var(--muted); font-weight:500 }
+  .hero{ padding:44px 0 26px }
+  .hero .traco{ width:56px; height:4px; background:var(--accent); margin-bottom:18px }
+  .hero h1{ font-size:clamp(32px,7vw,52px); line-height:1.05; letter-spacing:-.02em }
+  .hero p{ margin-top:12px; font-size:18px; color:#3F3F46; max-width:620px }
+  .aviso{ border-left:3px solid var(--accent); padding:4px 0 4px 14px; margin:6px 0 34px; color:#3F3F46; font-size:15px }
+  .aviso b{ color:var(--ink); display:block; font-size:16px }
+  h2.sec{ font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin:0 0 14px }
+  .lista{ display:grid; gap:16px; margin-bottom:38px }
+  a.lab{ display:grid; grid-template-columns:1fr auto; gap:16px; align-items:center; text-decoration:none; border:1px solid var(--line); border-radius:14px; padding:20px 22px; transition:border-color .15s, box-shadow .15s }
+  a.lab:hover, a.lab:focus-visible{ border-color:var(--ink); box-shadow:0 2px 0 var(--ink) }
+  .lab .tag{ font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); font-weight:700 }
+  .lab h3{ font-size:24px; line-height:1.15; margin:2px 0 4px; letter-spacing:-.01em }
+  .lab p{ color:#3F3F46; font-size:15px }
+  .lab ul{ list-style:none; display:flex; flex-wrap:wrap; gap:6px; margin-top:10px }
+  .lab li{ background:var(--soft); border-radius:6px; padding:3px 9px; font-size:13px; color:#3F3F46 }
+  .lab .seta{ font-size:26px; color:var(--accent); font-weight:700 }
+  footer{ border-top:1px solid var(--line); padding:22px 0 34px; font-size:13px; color:var(--muted) }
+  footer .wrap{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px }
+  @media (max-width:480px){ a.lab{ grid-template-columns:1fr; padding:18px } .lab .seta{ display:none } }
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="wrap"><svg viewBox="-22 -49 44 58" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="scale(1,-1)"><path d="M0 0V39M0 39L-4 44M0 39L4 44M0 21L-17 37L-11 43M0 21L17 37L11 43M0 20L-17 7L0 -5L17 7Z"/></g></svg>Estudos <span>· Material de apoio</span></div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="traco"></div>
+    <h1>Link de estudos</h1>
+    <p>Todos os materiais num lugar só: resumos, revisões flash, questões e treino prático, separados por matéria.</p>
+  </section>
+
+  <div class="aviso"><b>Não é referência bibliográfica.</b>Resumos de estudo feitos com base nas aulas e nas diretrizes atuais. Não servem como material para recurso: a fonte original deve ser consultada.</div>
+
+  <h2 class="sec">8º período</h2>
+  <div class="lista">
+    <a class="lab" href="https://batistazz.github.io/hmec-lab/">
+      <div><div class="tag">HMEC 8</div><h3>HMEC Lab</h3><p>Os 6 temas da D2 teórica, com resumo e revisão flash.</p>
+        <ul><li>SCA</li><li>CAD e EHH</li><li>DHG</li><li>Sepse</li><li>Intoxicações</li><li>Crise convulsiva</li></ul></div>
+      <span class="seta" aria-hidden="true">→</span>
+    </a>
+    <a class="lab" href="https://batistazz.github.io/toce-lab/">
+      <div><div class="tag">Monitoria de TOCE</div><h3>TOCE Lab</h3><p>Técnica operatória e cirurgia: 12 temas, questões comentadas, OSCE e flashcards.</p>
+        <ul><li>12 resumos</li><li>600 questões</li><li>9 estações de OSCE</li><li>30 casos</li><li>Flashcards</li></ul></div>
+      <span class="seta" aria-hidden="true">→</span>
+    </a>
+  </div>
+
+  <h2 class="sec">Internato</h2>
+  <div class="lista">
+    <a class="lab" href="https://batistazz.github.io/pediatria-lab/">
+      <div><div class="tag">Pediatria · 10º período</div><h3>Pediatria Lab</h3><p>Resumos para o estágio de pediatria, com questões e prescrições.</p>
+        <ul><li>11 temas</li><li>Questões</li><li>Prescrições</li></ul></div>
+      <span class="seta" aria-hidden="true">→</span>
+    </a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap"><span>João Batista Fernandes Júnior · UniBH Vespasiano</span><span>Não é referência bibliográfica nem material para recurso.</span></div>
+</footer>
+</body>
+</html>
